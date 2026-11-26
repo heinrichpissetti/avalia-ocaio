@@ -1,0 +1,133 @@
+header{
+    background-color: rgb(24, 23, 23);
+    height: 200px;
+    padding: 20px 0;
+}
+h1 img{
+    width: 350px;
+}
+nav li{
+    display:inline;
+    margin: 0 0 0 15px;
+}
+nav a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: rgb(92, 45, 221);
+    font-size: 22px;
+    font-weight: bold;  
+}
+
+nav a:hover{
+    color:aliceblue;
+    text-decoration:underline;
+
+}                                          
+.caixa{
+    position: relative;
+    width: 940px;
+    margin: 0 auto;
+   
+}
+nav{
+    position: absolute;
+    top: 110px;
+    right: 0 ;
+}
+.servicos {
+    width: 940px;
+     margin: 0 auto;
+     padding: 50px 0;
+}
+.servicos li{
+    display: inline-block;
+    width: 30%;
+    text-align: center;
+    vertical-align: top;
+    margin: 0 1.5%;
+    padding: 30 px 20 px;
+    box-sizing: border-box;
+    border: 2px solid rgb(194, 5, 162);
+}
+.servicos li:hover{
+    color: rgb(19, 18, 18);
+    border-color:bisque;
+
+}
+.servicos li:active{
+   background-color: rgb(205, 10, 176);
+}
+.servicos h2 {
+    font-size: 300 px;
+    font-weight: bold;
+}
+
+.servicos img{
+    width: 200px;
+}
+
+.descricao {
+    font-size: 18px;
+}
+.preco {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+footer{
+    text-align: center;
+    background-color: rgb(19, 18, 18);;
+    padding: 40px 0 ;
+}
+footer img {
+    width: 550px ;
+   
+}
+main{
+    width: 940px;
+    margin:0 auto;
+}
+form{
+    margin: 40px 0;
+}
+form label,form p{
+    display: block;
+    font-size: 20px;
+    margin: 0 0 10px;
+}
+form input{
+    display: block;
+    margin: 0 0 20px;
+    padding: 10px 25px;
+    width: 50%;
+}
+.enviar{
+    background-color: rgb(27, 27, 27);
+    width: 40%;
+    padding: 12px;
+    color: rgb(233, 230, 226);
+    font-weight: bold;
+    font-size: 18px;
+    border: none;
+    border-radius: 1000px;
+    cursor: pointer;
+    transition: 3s all;
+}
+.enviar:hover{
+    background-color: rgb(235, 229, 232);
+    transform: scale(1.2);
+     transform: rotate(360deg);
+     
+}
+
+.meiodoinicio{
+    width: 100%;
+    background: transparent;
+}
+
+body {
+    background-color: rgb(101, 38, 218);
+    color: white;
+}
+
+
